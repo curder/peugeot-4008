@@ -18,6 +18,8 @@ export const latestKilometers: number = 31250;
 
 // 按时间倒序记录（最新在最前），新增记录插入到开头，方便查看最新数据；展示顺序由 costs 层排序。
 export const records: FuelRecord[] = [
+    // 高德地图加油优惠：原价 300.01 元，实付 275.51 元
+    {date: "2026-12-19", unitPrice: 8.54, oilVolume: 35.13, amount: 275.51},
     {date: "2026-10-06", unitPrice: 9.09, oilVolume: 33.01, amount: 300.0},
     {date: "2026-10-02", unitPrice: 9.17, oilVolume: 41.44, amount: 380.0},
     {date: "2026-05-04", unitPrice: 8.93, oilVolume: 22.40, amount: 200.0},
